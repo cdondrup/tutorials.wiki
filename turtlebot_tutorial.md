@@ -85,7 +85,7 @@ To get you off the ground quickly, all the source code shown in the lecture is a
 
 *Make sure you call in a demonstrator to show your achievements to gain those marks*
 
-1. Take the example code fragment [`colour_contours.py`](https://github.com/cdondrup/tutorials/blob/master/scripts/colour_contours.py). Please modify it so you can read from the camera of one of your two simulated turtlebots in the simulation environment.
+1. Take the example code fragment [`color_contours.py`](https://github.com/cdondrup/tutorials/blob/master/scripts/color_contours.py). Please modify it so you can read from the camera of one of your two simulated turtlebots in the simulation environment.
 1. You shall try write Python code to read images from your robot, display them using OpenCV methods, and try out colour slicing as presented in the example file to segment a coloured object of your choice. Maybe the brightly green-coloured box located on top of each simulated robot?! Try to find suitable parameters to robustly segment that blob and show the output.
 
 ### Task 4: Control and more Programming
