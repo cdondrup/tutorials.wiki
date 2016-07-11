@@ -1,6 +1,6 @@
 # Welcome to the Turtlebot tutorial
 
-This Wiki is adapted from the Robotics course work of the [University of Lincoln](http://www.lincoln.ac.uk) from the [L-CAS teaching wiki](https://github.com/LCAS/teaching/wiki/CMP3103M).
+This Wiki is adapted from the Robotics course work of the [University of Lincoln](http://www.lincoln.ac.uk) from the [L-CAS teaching wiki](https://github.com/LCAS/teaching/wiki/CMP3103M) developed by [Christian Dondrup](http://www.dondrup.net) and [Marc Hanheide](http://www.hanheide.net).
 
 ## Tasks
 
