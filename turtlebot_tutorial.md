@@ -10,7 +10,7 @@ This task mostly looks at simulation and setting up our computers and working en
 
 1. boot into the Virtual box for Linux
 1. get used to work with the terminal in Linux: a good starting point is [the official tutorial for beginners](https://help.ubuntu.com/community/UsingTheTerminal). _Please skip the bit about adding a new user._
-1. familiarise yourself with the programming environment [Spyder](https://pythonhosted.org/spyder/)
+1. familiarise yourself with the programming environment [Spyder](https://pythonhosted.org/spyder/) ([python intro slides](https://docs.google.com/presentation/d/1zYNBNJngCGD5w5bpJtIxIkYpqjoz5vuVZ4m9nLRuR8A/edit?usp=sharing))
 1. get some basic ROS commands and python programming going: the tutorials 1-13 form [the official ROS tutorials](http://wiki.ros.org/ROS/Tutorials). *Please start at 1.3 and skip 12. If prompted for a build version select **catkin** and if asked for a ROS version select **Indigo** *
 1. try the simulation following the [[simulator_tutorial]].
 
