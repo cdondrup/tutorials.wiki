@@ -25,7 +25,7 @@ This task mostly looks at simulation and setting up our computers and working en
 1. Finally, we'll use `rostopic pub` to make the robot move try to develop the following command using the `Tab` key for auto completion (do not directly copy this as it will not work): 
 
     ```
-  rostopic pub /cmd_vel geometry_msgs/Twist "
+  rostopic pub /turtlebot_1/cmd_vel geometry_msgs/Twist "
   linear:
     x: 0.0
     y: 0.0
