@@ -1,7 +1,7 @@
 ## Setting up your local ros workspace
 **I will assume these standard names for workspace and packages. Please amend the commands where necessary if your workspace or package is called differently.**
 
-* Create a workspace if you don't have one yet (skip if you done that for the ROS tutorial already):
+* Create a workspace if you don't have one yet (skip if you have done that for the ROS tutorial already):
 
   ```
   mkdir -p ~/catkin_ws/src; cd ~/catkin_ws/src; catkin_init_workspace .;
