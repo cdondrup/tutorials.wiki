@@ -51,7 +51,7 @@ This task mostly looks at simulation and setting up our computers and working en
 
 **What to sent to the robot?***
 
-A `Twist` message has two parts that are important:
+A [`Twist` message](http://docs.ros.org/api/geometry_msgs/html/msg/Twist.html) has two parts that are important:
 * `Twist.linear`: this has x,y,z components for which you can specify the speed in m/s. Please don't go beyond 0.6
 * `Twist.angular`: this also has x,y,z components and determines how quick the robot should rotate around one of the axes in radians/s. Please don't go beyond PI.
 To determine which axis you want to move along and turn around, please have a look at the picture below:
