@@ -47,3 +47,4 @@ spyder
 
 ## Some hints:
 
+**Spoiler Alert!** [[Code snippet to send Twist messages on a topic|Sending-Twist-messages]]
