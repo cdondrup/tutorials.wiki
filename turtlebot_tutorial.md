@@ -69,7 +69,7 @@ Good luck!
 
 ### Task 3: Computer Vision with ROS and OpenCV
 
-In this workshop, you shall learn how to 
+In this task, you shall learn how to 
 
 1. retrieve images from ROS topics
 1. convert images into the OpenCV format
@@ -83,8 +83,6 @@ To get you off the ground quickly, all the source code shown in the lecture is a
 * [`color_contours.py`](https://github.com/cdondrup/tutorials/blob/master/scripts/color_contours.py) to get an idea about colour slicing as introduced in the lecture. Also read about [Changing Colour Spaces](https://opencv-python-tutroals.readthedocs.org/en/latest/py_tutorials/py_imgproc/py_colorspaces/py_colorspaces.html#converting-colorspaces).
 
 #### Tasks
-
-*Make sure you call in a demonstrator to show your achievements to gain those marks*
 
 1. Take the example code fragment [`color_contours.py`](https://github.com/cdondrup/tutorials/blob/master/scripts/color_contours.py). Please modify it so you can read from the camera of one of your two simulated turtlebots in the simulation environment.
 1. You shall try write Python code to read images from your robot, display them using OpenCV methods, and try out colour slicing as presented in the example file to segment a coloured object of your choice. Maybe the brightly green-coloured box located on top of each simulated robot?! Try to find suitable parameters to robustly segment that blob and show the output.
