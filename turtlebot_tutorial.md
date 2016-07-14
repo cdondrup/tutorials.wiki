@@ -11,14 +11,14 @@ This task mostly looks at simulation and setting up our computers and working en
 1. boot into the Virtual box for Linux
 1. get used to work with the terminal in Linux: a good starting point is [the official tutorial for beginners](https://help.ubuntu.com/community/UsingTheTerminal). _Please skip the bit about adding a new user._
 1. familiarise yourself with the programming environment [Spyder](https://pythonhosted.org/spyder/) ([python intro slides](https://docs.google.com/presentation/d/1zYNBNJngCGD5w5bpJtIxIkYpqjoz5vuVZ4m9nLRuR8A/edit?usp=sharing))
-1. get some basic ROS commands and python programming going: the tutorials 1-13 form [the official ROS tutorials](http://wiki.ros.org/ROS/Tutorials). *Please start at 1.3 and skip 12. If prompted for a build version select **catkin** and if asked for a ROS version select **Indigo** *
+1. get some basic ROS commands and python programming going: the tutorials 1-7 form [the official ROS tutorials](http://wiki.ros.org/ROS/Tutorials). *Please start at 1.3. If prompted for a build version select **catkin** and if asked for a ROS version select **Indigo** *
 1. try the simulation following the [[simulator_tutorial]].
 
 ### Task 2: First steps with ROS
 
 *If you closed it, start the simulator using the Lab C environment, see the [[simulator_tutorial]] for that* 
 
-1. In a terminal try out the command: `rostopic` you have seen in the ROS tutprials.
+1. In a terminal try out the command: `rostopic` you have seen in the ROS tutorials.
 1. First run `rostopic -h` in your terminal to see all the options it has (`-h` is always a good idea for any command in a terminal, sometimes it needs `--help` instead). 
 1. Run `rostopic list` and discuss with your neighbour what you see. Also try `rostopic echo /odom` and make the robot move in simulation using the keyop. What do you see?
 1. Then run `rostopic pub -h` to get more detail about the sub-command `pub`. 
@@ -42,7 +42,8 @@ This task mostly looks at simulation and setting up our computers and working en
 
 **Programming task**
 
-1. Remember the tutorial: [how to create a publisher in python](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29). Now we want to publish a `geometry_msgs/Twist` to `/cmd_vel`.
+1. Have a look at the tutorial: [how to create a publisher in python](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29). 
+1. Now we want to publish a `geometry_msgs/Twist` to `/cmd_vel`.
 
 1. To create a workspace and package and start spyder correctly, please have a look at [[First Turtlebot coding]]
 
